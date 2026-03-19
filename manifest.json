@@ -1,0 +1,9 @@
+{
+  "name": "Dropdown Maker",
+  "id": "1616451088323992466",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "documentAccess": "dynamic-page",
+  "editorType": ["figma"]
+}
